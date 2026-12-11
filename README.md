@@ -11,6 +11,16 @@
 ![AI](https://img.shields.io/badge/AI-Local_Qwen3-purple)
 ![Safety](https://img.shields.io/badge/Human_Review-Required-orange)
 
+## 🎬 Project Demonstration
+
+[![Watch PackShift AI Demo](https://img.youtube.com/vi/M4Auek2opoU/0.jpg)](https://youtu.be/M4Auek2opoU)
+
+▶️ [Watch the PackShift AI demonstration on YouTube](https://youtu.be/M4Auek2opoU)
+
+The demonstration showcases supplier notice extraction,
+Relate graph intelligence, downstream impact analysis,
+predictive simulation, and engineering validation.
+
 ## The Problem
 
 A supplier changes its packaging from 12 units per case to 10.
